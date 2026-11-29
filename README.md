@@ -20,7 +20,10 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 ## 📥 Instalação
 
-1. Baixe o repositório (botão **Code → Download ZIP**) ou clone:
+1. Baixe o pack (**recomendado**, ~228 MB) ou clone o repositório:
+
+   - **Download direto:** [Ben10-Alien-Force-PS2-HD-Textures-v0.1.zip](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/download/v0.1/Ben10-Alien-Force-PS2-HD-Textures-v0.1.zip)
+   - **Todas as versões:** [Releases](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases)
 
    ```bash
    git clone https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures.git
