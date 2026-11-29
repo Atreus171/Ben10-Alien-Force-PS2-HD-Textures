@@ -1,0 +1,110 @@
+# Ben 10: Alien Force (PS2) — HD Texture Pack
+
+> **Status: EM PROGRESSO / WORK IN PROGRESS** 🚧
+> O pack **não está completo**. As texturas são adicionadas aos poucos, conforme são upscaladas e testadas.
+
+Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStation 2, feito para o emulador **PCSX2**.
+
+| | |
+|---|---|
+| **Jogo** | Ben 10: Alien Force (2008) |
+| **Plataforma** | PlayStation 2 |
+| **Serial (NTSC-U)** | `SLUS-21815` |
+| **Serial (PAL)** | `SLES-55440` |
+| **Emulador** | PCSX2 1.7.x / 2.x |
+| **Formato** | PNG |
+| **Texturas no pack** | 775 (e contando) |
+| **Tamanho** | ~228 MB |
+
+---
+
+## 📥 Instalação
+
+1. Baixe o repositório (botão **Code → Download ZIP**) ou clone:
+
+   ```bash
+   git clone https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures.git
+   ```
+
+2. Copie a pasta `SLUS-21815` para a pasta `textures` do PCSX2.
+
+   - **Modo portable:** `PCSX2\textures\SLUS-21815\replacements\*.png`
+   - **Modo normal:** `Documentos\PCSX2\textures\SLUS-21815\replacements\*.png`
+
+   A estrutura final precisa ficar exatamente assim:
+
+   ```
+   textures/
+   └── SLUS-21815/
+       └── replacements/
+           ├── 12a854fdc54b60fe-2519bc45e4a71b32-00001993.png
+           ├── 12bfbe3a3c718443-1ae1f94bfd66fce3-00001d93.png
+           └── ...
+   ```
+
+3. No PCSX2, clique com o botão direito no jogo → **Properties** (Propriedades) → **Graphics** (Gráficos) → aba **Texture Replacement** e marque:
+
+   - ✅ **Load Textures**
+   - ✅ **Asynchronous Texture Loading** (recomendado)
+
+4. Ainda em **Graphics**, aumente a **Internal Resolution** para pelo menos **2x Native** e ative **Anti-Blur** na aba *Display*.
+
+5. Inicie o jogo.
+
+> ⚠️ **Importante:** o pack foi gerado para a versão **NTSC-U (`SLUS-21815`)**. Na versão PAL (`SLES-55440`) os hashes das texturas são diferentes — renomear a pasta **não** faz o pack funcionar corretamente.
+
+### Solução de problemas
+
+| Problema | Causa provável / solução |
+|---|---|
+| Nenhuma textura carrega | Nome da pasta diferente do serial do jogo; `Load Textures` desmarcado; estrutura de pastas errada |
+| Textura invisível ou transparente | Textura corrompida no upscale — remova o PNG específico e abra uma issue |
+| Travamentos / stutter | Desative *Asynchronous Texture Loading* e ative *Precache Textures* (usa mais RAM) |
+| Visual "borrado" | Aumente a Internal Resolution para 3x ou mais |
+
+---
+
+## 📋 Progresso
+
+- [x] Texturas de cenário / personagens (parcial)
+- [ ] Fontes e HUD
+- [ ] Efeitos e partículas
+- [ ] Todos os níveis
+- [ ] Menu e telas de loading
+
+O jogo tem um problema conhecido de *dump* infinito de texturas repetidas, o que torna o processo lento — por isso o pack é atualizado em etapas.
+
+---
+
+## 🤝 Contribuindo
+
+Sugestões, texturas faltando ou texturas com defeito são bem-vindas:
+
+1. Abra uma **Issue** descrevendo o problema (de preferência com print do local no jogo).
+2. Ou envie um **Pull Request** com os PNGs novos/corrigidos dentro de `SLUS-21815/replacements/`.
+
+Ao upscalar, evite mover pixels entre os canais de cor e alpha — isso quebra a textura no jogo.
+
+---
+
+## ⚖️ Aviso legal / Disclaimer
+
+Projeto **feito por fãs, sem fins lucrativos**. Não é afiliado à Cartoon Network, à D3Publisher ou à Bandai Namco.
+
+- **Nenhum arquivo de jogo original é distribuído aqui** — apenas texturas modificadas/upscaladas, que exigem que você possua uma cópia legítima do jogo.
+- **Ben 10** e todos os personagens relacionados são marcas de seus respectivos proprietários.
+- Se você é detentor de direitos e deseja a remoção do conteúdo, abra uma issue e o repositório será retirado.
+
+---
+
+## 🇺🇸 English
+
+HD texture pack for **Ben 10: Alien Force** (PS2) for use with **PCSX2**.
+
+**Status: work in progress** — 775 textures so far, more to come.
+
+**Install:** copy the `SLUS-21815` folder into your PCSX2 `textures` directory, then enable **Load Textures** and **Asynchronous Texture Loading** under *Properties → Graphics → Texture Replacement*. Set Internal Resolution to at least 2x Native.
+
+Built for the **NTSC-U** release (`SLUS-21815`). The PAL release (`SLES-55440`) uses different texture hashes and is not supported.
+
+Fan-made, non-commercial. No original game files are included; you must own a legitimate copy of the game.

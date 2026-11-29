@@ -1,0 +1,18 @@
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporários / editores
+*.tmp
+*.bak
+*~
+.idea/
+.vscode/
+
+# Não versionar dumps de textura nem material de trabalho
+dumps/
+*.dds
+*.zip
+*.rar
+*.7z
