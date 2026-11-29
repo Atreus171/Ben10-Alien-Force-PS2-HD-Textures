@@ -20,6 +20,7 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 | **Emulador** | PCSX2 1.7.x / 2.x |
 | **Formato** | PNG |
 | **Upscale** | Upscayl — modelo **UltraSharp** |
+| **Prompts de botão** | PlayStation = upscale · Xbox = editado com ChatGPT |
 | **Texturas no pack** | 775 (e contando) |
 | **Tamanho** | ~228 MB |
 
@@ -108,6 +109,11 @@ Se preferir os símbolos do PS2 original (✕ ○ △ □, L1/L2/R1/R2, L3/R3), 
 incluída em [`extras/buttons-playstation/`](extras/buttons-playstation/):
 copie os dois PNGs de lá para `SLUS-21815/replacements/`, sobrescrevendo os arquivos de
 mesmo nome, e reinicie o jogo.
+
+> **Sobre a variante Xbox:** os prompts e o diagrama do controle Xbox foram **editados com
+> o ChatGPT** (edição de imagem), usando as texturas do PS2 como base. Não são upscale —
+> por isso o diagrama Xbox tem 1254×1254, enquanto o do PlayStation tem 1536×1536.
+> A variante PlayStation é 100% upscale das texturas originais.
 
 ---
 
