@@ -73,6 +73,23 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 ---
 
+## 🎮 Layout de botões — Xbox (padrão) ou PlayStation
+
+O pack vem com o **layout de botões do Xbox** nos prompts e menus:
+
+| Ação | Xbox (padrão) |
+|---|---|
+| Botões de ação | A / B / X / Y |
+| Gatilhos | LB / LT / RB / RT |
+| Analógicos | LS / RS |
+
+Se preferir os símbolos do PS2 original (✕ ○ △ □, L1/L2/R1/R2, L3/R3), use a variante
+incluída em [`extras/buttons-playstation/`](extras/buttons-playstation/):
+copie os dois PNGs de lá para `SLUS-21815/replacements/`, sobrescrevendo os arquivos de
+mesmo nome, e reinicie o jogo.
+
+---
+
 ## 📋 Progresso
 
 | Área | Status |
