@@ -20,7 +20,7 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 | **Emulador** | PCSX2 1.7.x / 2.x |
 | **Formato** | PNG |
 | **Upscale** | Upscayl — modelo **UltraSharp** |
-| **Prompts de botão** | PlayStation = upscale · Xbox = editado com ChatGPT |
+| **Prompts de botão** | PlayStation (padrão, upscale) · Xbox (extra, editado com ChatGPT) |
 | **Texturas no pack** | 775 (e contando) |
 | **Tamanho** | ~228 MB |
 
@@ -95,25 +95,24 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 ---
 
-## 🎮 Layout de botões — Xbox (padrão) ou PlayStation
+## 🎮 Layout de botões — PlayStation (padrão) ou Xbox (extra)
 
-O pack vem com o **layout de botões do Xbox** nos prompts e menus:
+O pack vem com o **layout de botões do PlayStation**, upscale das texturas originais do PS2:
 
-| Ação | Xbox (padrão) |
+| Ação | PlayStation (padrão) |
 |---|---|
-| Botões de ação | A / B / X / Y |
-| Gatilhos | LB / LT / RB / RT |
-| Analógicos | LS / RS |
+| Botões de ação | ✕ / ○ / △ / □ |
+| Gatilhos | L1 / L2 / R1 / R2 |
+| Analógicos | L3 / R3 |
 
-Se preferir os símbolos do PS2 original (✕ ○ △ □, L1/L2/R1/R2, L3/R3), use a variante
-incluída em [`extras/buttons-playstation/`](extras/buttons-playstation/):
-copie os dois PNGs de lá para `SLUS-21815/replacements/`, sobrescrevendo os arquivos de
-mesmo nome, e reinicie o jogo.
+Se preferir o **layout do Xbox** (A/B/X/Y, LB/LT/RB/RT, LS/RS), use a variante incluída em
+[`extras/buttons-xbox/`](extras/buttons-xbox/): copie os dois PNGs de lá para
+`SLUS-21815/replacements/`, sobrescrevendo os arquivos de mesmo nome, e reinicie o jogo.
 
 > **Sobre a variante Xbox:** os prompts e o diagrama do controle Xbox foram **editados com
 > o ChatGPT** (edição de imagem), usando as texturas do PS2 como base. Não são upscale —
 > por isso o diagrama Xbox tem 1254×1254, enquanto o do PlayStation tem 1536×1536.
-> A variante PlayStation é 100% upscale das texturas originais.
+> Por isso ela fica em `extras/`: o pack padrão é 100% upscale.
 
 ---
 
