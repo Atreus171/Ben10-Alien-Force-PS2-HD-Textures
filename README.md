@@ -2,8 +2,12 @@
 
 > **Status: WIP ANTECIPADO / EARLY WORK IN PROGRESS** 🚧
 >
-> ⚠️ **Cobertura atual: apenas parte da primeira fase.**
-> O pack **não é jogável de ponta a ponta com visual HD** — fora da área remasterizada, o jogo roda com as texturas originais. Trate esta versão como **preview / prova de conceito**.
+> **Cobertura atual:**
+> - 🟢 **HUD e menus** — remasterizados (valem para o jogo inteiro)
+> - 🟡 **Fase 1** — apenas parte
+> - ⬜ **Resto das fases** — texturas originais
+>
+> Ou seja: a interface fica consistente em todo o jogo, mas fora do trecho remasterizado da fase 1 o cenário continua no original. Trate esta versão como **preview / prova de conceito**.
 
 Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStation 2, feito para o emulador **PCSX2**.
 
@@ -73,10 +77,12 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 | Área | Status |
 |---|---|
+| HUD | 🟢 Remasterizado |
+| Menus e telas de loading | 🟢 Remasterizado |
+| Fontes | ❔ A confirmar |
 | Fase 1 — trecho inicial | 🟡 Parcial (é o que existe hoje) |
 | Fase 1 — resto | ⬜ Não iniciado |
 | Fases 2 em diante | ⬜ Não iniciado |
-| HUD, fontes e menus | ⬜ Não iniciado |
 | Efeitos e partículas | ⬜ Não iniciado |
 
 O jogo tem um problema conhecido de *dump* infinito de texturas repetidas, o que torna o processo lento — por isso o pack é atualizado em etapas, uma área por vez.
@@ -108,7 +114,7 @@ Projeto **feito por fãs, sem fins lucrativos**. Não é afiliado à Cartoon Net
 
 HD texture pack for **Ben 10: Alien Force** (PS2) for use with **PCSX2**.
 
-**Status: early work in progress.** Coverage is currently limited to **part of the first level** — the rest of the game still uses original textures. 775 textures so far.
+**Status: early work in progress.** **HUD and menus are fully remastered** (they apply to the whole game). Level 1 is only partially covered — the rest of the game still uses original textures. 775 textures so far.
 
 **Install:** copy the `SLUS-21815` folder into your PCSX2 `textures` directory, then enable **Load Textures** and **Asynchronous Texture Loading** under *Properties → Graphics → Texture Replacement*. Set Internal Resolution to at least 2x Native.
 
