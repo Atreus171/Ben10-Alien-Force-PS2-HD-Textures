@@ -73,6 +73,26 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 ---
 
+## 📸 Comparações
+
+**Fase 1 — docas** (água, madeira, casco do barco)
+
+![Comparação: docas](docs/screenshots/01-gameplay-docks.png)
+
+**Fase 1 — parque** (placas "MILK JUG TOSS" / "DARTS", pilares do Omnitrix)
+
+![Comparação: parque](docs/screenshots/02-gameplay-carnival.png)
+
+**Prompts de botão — Xbox vs PlayStation**
+
+![Comparação: control layout](docs/screenshots/03-control-layout-buttons.png)
+
+![Comparação: pause menu](docs/screenshots/04-pause-menu-buttons.png)
+
+> As imagens são geradas por [`tools/make-comparisons.ps1`](tools/make-comparisons.ps1) a partir de prints do PCSX2.
+
+---
+
 ## 🎮 Layout de botões — Xbox (padrão) ou PlayStation
 
 O pack vem com o **layout de botões do Xbox** nos prompts e menus:
