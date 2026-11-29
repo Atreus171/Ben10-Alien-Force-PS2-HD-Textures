@@ -19,6 +19,7 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 | **Serial (PAL)** | `SLES-55440` |
 | **Emulador** | PCSX2 1.7.x / 2.x |
 | **Formato** | PNG |
+| **Upscale** | Upscayl — modelo **UltraSharp** |
 | **Texturas no pack** | 775 (e contando) |
 | **Tamanho** | ~228 MB |
 
@@ -107,6 +108,17 @@ Se preferir os símbolos do PS2 original (✕ ○ △ □, L1/L2/R1/R2, L3/R3), 
 incluída em [`extras/buttons-playstation/`](extras/buttons-playstation/):
 copie os dois PNGs de lá para `SLUS-21815/replacements/`, sobrescrevendo os arquivos de
 mesmo nome, e reinicie o jogo.
+
+---
+
+## 🔧 Como foi feito
+
+1. **Dump** das texturas no PCSX2 (`Texture Replacement → Texture Dumping`), incluindo mipmaps
+2. **Upscale** no **Upscayl** com o modelo **UltraSharp**
+3. Mipmaps exportados junto das texturas principais (`-mip1`, `-mip2`, ...)
+4. Teste in-game área por área, removendo texturas que quebraram no upscale
+
+Resoluções no pack: 96×96 até 1536×1536 (escala dobrando: 96 → 192 → 384 → 768 → 1536).
 
 ---
 
