@@ -4,10 +4,12 @@
 >
 > **Cobertura atual:**
 > - 🟢 **HUD e menus** — remasterizados (valem para o jogo inteiro)
-> - 🟡 **Fase 1** — apenas parte
-> - ⬜ **Resto das fases** — texturas originais
+> - 🟢 **Fase 1** — completa
+> - 🟢 **Fase 2** — completa
+> - 🟡 **Fase 3** — início
+> - ⬜ **Fases restantes** — texturas originais
 >
-> Ou seja: a interface fica consistente em todo o jogo, mas fora do trecho remasterizado da fase 1 o cenário continua no original. Trate esta versão como **preview / prova de conceito**.
+> Ou seja: a interface fica consistente em todo o jogo, e as fases 1 e 2 já estão em HD. Da fase 3 em diante, o cenário continua no original.
 
 Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStation 2, feito para o emulador **PCSX2**.
 
@@ -21,16 +23,16 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 | **Formato** | PNG |
 | **Upscale** | Upscayl — modelo **UltraSharp** |
 | **Prompts de botão** | PlayStation (padrão, upscale) · Xbox (extra, editado com ChatGPT) |
-| **Texturas no pack** | 775 (e contando) |
-| **Tamanho** | ~228 MB |
+| **Texturas no pack** | 2.306 arquivos (967 texturas + 1.339 mipmaps) |
+| **Tamanho** | ~745 MB |
 
 ---
 
 ## 📥 Instalação
 
-1. Baixe o pack (**recomendado**, ~228 MB) ou clone o repositório:
+1. Baixe o pack (**recomendado**, ~745 MB) ou clone o repositório:
 
-   - **Download direto:** [Ben10-Alien-Force-PS2-HD-Textures-v0.1.zip](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/download/v0.1/Ben10-Alien-Force-PS2-HD-Textures-v0.1.zip)
+   - **Download direto:** [Ben10-Alien-Force-PS2-HD-Textures-v0.2.zip](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/download/v0.2/Ben10-Alien-Force-PS2-HD-Textures-v0.2.zip)
    - **Todas as versões:** [Releases](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases)
 
    ```bash
@@ -134,9 +136,10 @@ Resoluções no pack: 96×96 até 1536×1536 (escala dobrando: 96 → 192 → 38
 | HUD | 🟢 Remasterizado |
 | Menus e telas de loading | 🟢 Remasterizado |
 | Fontes | ❔ A confirmar |
-| Fase 1 — trecho inicial | 🟡 Parcial (é o que existe hoje) |
-| Fase 1 — resto | ⬜ Não iniciado |
-| Fases 2 em diante | ⬜ Não iniciado |
+| Fase 1 | 🟢 Completa |
+| Fase 2 | 🟢 Completa |
+| Fase 3 | 🟡 Início |
+| Fases 4+ | ⬜ Não iniciado |
 | Efeitos e partículas | ⬜ Não iniciado |
 
 O jogo tem um problema conhecido de *dump* infinito de texturas repetidas, o que torna o processo lento — por isso o pack é atualizado em etapas, uma área por vez.
@@ -168,7 +171,7 @@ Projeto **feito por fãs, sem fins lucrativos**. Não é afiliado à Cartoon Net
 
 HD texture pack for **Ben 10: Alien Force** (PS2) for use with **PCSX2**.
 
-**Status: early work in progress.** **HUD and menus are fully remastered** (they apply to the whole game). Level 1 is only partially covered — the rest of the game still uses original textures. 775 textures so far.
+**Status: work in progress.** **HUD and menus are fully remastered** (they apply to the whole game). **Levels 1 and 2 are complete**, and level 3 has just started — the remaining levels still use original textures. 2,306 files so far (967 textures + 1,339 mipmaps).
 
 **Install:** copy the `SLUS-21815` folder into your PCSX2 `textures` directory, then enable **Load Textures** and **Asynchronous Texture Loading** under *Properties → Graphics → Texture Replacement*. Set Internal Resolution to at least 2x Native.
 
