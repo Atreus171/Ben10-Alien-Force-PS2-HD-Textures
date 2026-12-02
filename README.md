@@ -23,7 +23,7 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 | **Emulador** | PCSX2 1.7.x / 2.x |
 | **Formato** | PNG |
 | **Upscale** | Upscayl — modelo **UltraSharp** |
-| **Prompts de botão** | PlayStation (padrão, upscale) · Xbox (extra, editado com ChatGPT) |
+| **Prompts de botão** | PlayStation (padrão, upscale) · Xbox (extra, modelo 3D + edição assistida) |
 | **Texturas no pack** | 3.275 arquivos (1.365 texturas + 1.910 mipmaps) |
 | **Tamanho** | ~1.061 MB |
 
@@ -90,9 +90,9 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 **Prompts de botão — Xbox vs PlayStation**
 
-![Comparação: control layout](docs/screenshots/03-control-layout-buttons.png)
-
 ![Comparação: pause menu](docs/screenshots/04-pause-menu-buttons.png)
+
+> A comparação da tela completa de controles será atualizada com o novo modelo Xbox 3D.
 
 > As imagens são geradas por [`tools/make-comparisons.ps1`](tools/make-comparisons.ps1) a partir de prints do PCSX2.
 
@@ -112,10 +112,10 @@ Se preferir o **layout do Xbox** (A/B/X/Y, LB/LT/RB/RT, LS/RS), use a variante i
 [`extras/buttons-xbox/`](extras/buttons-xbox/): copie os dois PNGs de lá para
 `SLUS-21815/replacements/`, sobrescrevendo os arquivos de mesmo nome, e reinicie o jogo.
 
-> **Sobre a variante Xbox:** os prompts e o diagrama do controle Xbox foram **editados com
-> o ChatGPT** (edição de imagem), usando as texturas do PS2 como base. Não são upscale —
-> por isso o diagrama Xbox tem 1254×1254, enquanto o do PlayStation tem 1536×1536.
-> Por isso ela fica em `extras/`: o pack padrão é 100% upscale.
+> **Sobre a variante Xbox:** o novo diagrama do controle foi criado em **1536×1536 a
+> partir de uma captura de um modelo 3D**, com acabamento/edição assistida. A folha de
+> prompts A/B/X/Y foi editada com o ChatGPT usando a textura original do PS2 como base.
+> Ela fica em `extras/` porque o pack padrão permanece 100% upscale das texturas originais.
 
 ---
 

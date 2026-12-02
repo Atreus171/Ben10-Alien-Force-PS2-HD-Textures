@@ -14,8 +14,6 @@ $pairs = @(
     @{ File = "Com a textura 1.png";   Label = "HD PACK";       Title = "Ben 10: Alien Force - Level 1 (docks)";       Out = "01-gameplay-docks.png" }
     @{ File = "sem 2.png";             Label = "ORIGINAL";      Title = "Ben 10: Alien Force - Level 1 (carnival)";    Out = "02-gameplay-carnival.png" }
     @{ File = "com 2.png";             Label = "HD PACK";       Title = "Ben 10: Alien Force - Level 1 (carnival)";    Out = "02-gameplay-carnival.png" }
-    @{ File = "menu botes ps sem.png"; Label = "PLAYSTATION (DEFAULT)";   Title = "Control Layout - button prompts";             Out = "03-control-layout-buttons.png" }
-    @{ File = "menu botoes xbox com.png"; Label = "XBOX (OPTIONAL)";       Title = "Control Layout - button prompts";             Out = "03-control-layout-buttons.png" }
     @{ File = "meno sem ps.png";       Label = "PLAYSTATION (DEFAULT)";   Title = "Pause Menu - button prompts";                 Out = "04-pause-menu-buttons.png" }
     @{ File = "menu com xbox.png";     Label = "XBOX (OPTIONAL)";          Title = "Pause Menu - button prompts";                 Out = "04-pause-menu-buttons.png" }
 )

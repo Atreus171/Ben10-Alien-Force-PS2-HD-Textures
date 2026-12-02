@@ -17,9 +17,10 @@ Esta pasta traz a variante **Xbox**:
 | Gatilhos | LB / LT / RB / RT |
 | Analógicos | LS / RS |
 
-> **Como foi feita:** estas duas texturas foram **editadas com o ChatGPT** (edição de
-> imagem), usando as texturas do PS2 como base. Não são upscale — por isso o diagrama do
-> controle Xbox tem 1254×1254, enquanto o do PlayStation tem 1536×1536.
+> **Como foi feita:** o diagrama do controle Xbox foi criado em **1536×1536 a partir de
+> uma captura de um modelo 3D**, com acabamento/edição assistida. A folha de prompts
+> A/B/X/Y foi editada com o ChatGPT usando a textura original do PS2 como base.
+> Estas duas texturas não fazem parte do upscale padrão.
 
 ## Como aplicar
 
