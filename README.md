@@ -1,15 +1,16 @@
 # Ben 10: Alien Force (PS2) — HD Texture Pack
 
-> **Status: WIP ANTECIPADO / EARLY WORK IN PROGRESS** 🚧
+> **Status: WIP / WORK IN PROGRESS** 🚧
 >
 > **Cobertura atual:**
 > - 🟢 **HUD e menus** — remasterizados (valem para o jogo inteiro)
 > - 🟢 **Fase 1** — completa
 > - 🟢 **Fase 2** — completa
-> - 🟡 **Fase 3** — início
-> - ⬜ **Fases restantes** — texturas originais
+> - 🟢 **Fase 3** — completa
+> - 🟡 **Fase 4** — início
+> - ⬜ **Fases 5+** — texturas originais
 >
-> Ou seja: a interface fica consistente em todo o jogo, e as fases 1 e 2 já estão em HD. Da fase 3 em diante, o cenário continua no original.
+> Ou seja: a interface fica consistente em todo o jogo, as fases 1–3 já estão em HD e a fase 4 está em andamento.
 
 Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStation 2, feito para o emulador **PCSX2**.
 
@@ -23,16 +24,16 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 | **Formato** | PNG |
 | **Upscale** | Upscayl — modelo **UltraSharp** |
 | **Prompts de botão** | PlayStation (padrão, upscale) · Xbox (extra, editado com ChatGPT) |
-| **Texturas no pack** | 2.306 arquivos (967 texturas + 1.339 mipmaps) |
-| **Tamanho** | ~745 MB |
+| **Texturas no pack** | 3.275 arquivos (1.365 texturas + 1.910 mipmaps) |
+| **Tamanho** | ~1.061 MB |
 
 ---
 
 ## 📥 Instalação
 
-1. Baixe o pack (**recomendado**, ~745 MB) ou clone o repositório:
+1. Baixe o pack (**recomendado**, ~1,04 GB) ou clone o repositório:
 
-   - **Download direto:** [Ben10-Alien-Force-PS2-HD-Textures-v0.2.zip](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/download/v0.2/Ben10-Alien-Force-PS2-HD-Textures-v0.2.zip)
+   - **Download direto:** [Ben10-Alien-Force-PS2-HD-Textures-v0.3.zip](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/download/v0.3/Ben10-Alien-Force-PS2-HD-Textures-v0.3.zip)
    - **Todas as versões:** [Releases](https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases)
 
    ```bash
@@ -138,8 +139,9 @@ Resoluções no pack: 96×96 até 1536×1536 (escala dobrando: 96 → 192 → 38
 | Fontes | ❔ A confirmar |
 | Fase 1 | 🟢 Completa |
 | Fase 2 | 🟢 Completa |
-| Fase 3 | 🟡 Início |
-| Fases 4+ | ⬜ Não iniciado |
+| Fase 3 | 🟢 Completa |
+| Fase 4 | 🟡 Início |
+| Fases 5+ | ⬜ Não iniciado |
 | Efeitos e partículas | ⬜ Não iniciado |
 
 O jogo tem um problema conhecido de *dump* infinito de texturas repetidas, o que torna o processo lento — por isso o pack é atualizado em etapas, uma área por vez.
