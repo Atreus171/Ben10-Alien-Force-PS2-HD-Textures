@@ -88,11 +88,19 @@ Pacote de texturas em alta definição para **Ben 10: Alien Force** do PlayStati
 
 ![Comparação: parque](docs/screenshots/02-gameplay-carnival.png)
 
+**Fase 2 — cânion**
+
+![Comparação: fase 2 cânion](docs/screenshots/05-gameplay-level-2-canyon.png)
+
+**Fase 2 — base**
+
+![Comparação: fase 2 base](docs/screenshots/06-gameplay-level-2-base.png)
+
 **Prompts de botão — Xbox vs PlayStation**
 
-![Comparação: pause menu](docs/screenshots/04-pause-menu-buttons.png)
+![Comparação: tela de controles](docs/screenshots/03-control-layout-buttons.png)
 
-> A comparação da tela completa de controles será atualizada com o novo modelo Xbox 3D.
+![Comparação: pause menu](docs/screenshots/04-pause-menu-buttons.png)
 
 > As imagens são geradas por [`tools/make-comparisons.ps1`](tools/make-comparisons.ps1) a partir de prints do PCSX2.
 

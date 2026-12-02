@@ -14,8 +14,14 @@ $pairs = @(
     @{ File = "Com a textura 1.png";   Label = "HD PACK";       Title = "Ben 10: Alien Force - Level 1 (docks)";       Out = "01-gameplay-docks.png" }
     @{ File = "sem 2.png";             Label = "ORIGINAL";      Title = "Ben 10: Alien Force - Level 1 (carnival)";    Out = "02-gameplay-carnival.png" }
     @{ File = "com 2.png";             Label = "HD PACK";       Title = "Ben 10: Alien Force - Level 1 (carnival)";    Out = "02-gameplay-carnival.png" }
+    @{ File = "menu botes ps sem.png"; Label = "PLAYSTATION (DEFAULT)"; Title = "Control Layout - button variants"; Out = "03-control-layout-buttons.png" }
+    @{ File = "menu botoes xbox novo.png"; Label = "XBOX 3D (OPTIONAL)"; Title = "Control Layout - button variants"; Out = "03-control-layout-buttons.png" }
     @{ File = "meno sem ps.png";       Label = "PLAYSTATION (DEFAULT)";   Title = "Pause Menu - button prompts";                 Out = "04-pause-menu-buttons.png" }
     @{ File = "menu com xbox.png";     Label = "XBOX (OPTIONAL)";          Title = "Pause Menu - button prompts";                 Out = "04-pause-menu-buttons.png" }
+    @{ File = "fase 2 sem.png";        Label = "ORIGINAL";      Title = "Ben 10: Alien Force - Level 2 (canyon)";      Out = "05-gameplay-level-2-canyon.png" }
+    @{ File = "fase 2 com.png";        Label = "HD PACK";       Title = "Ben 10: Alien Force - Level 2 (canyon)";      Out = "05-gameplay-level-2-canyon.png" }
+    @{ File = "fase 2 2 sem.png";      Label = "ORIGINAL";      Title = "Ben 10: Alien Force - Level 2 (base)";        Out = "06-gameplay-level-2-base.png" }
+    @{ File = "fase 2 2 com.png";      Label = "HD PACK";       Title = "Ben 10: Alien Force - Level 2 (base)";        Out = "06-gameplay-level-2-base.png" }
 )
 
 New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
@@ -66,8 +72,8 @@ for ($i = 0; $i -lt $pairs.Count; $i += 2) {
     $xRight = $pad + $w + $gap
 
     # rotulos
-    $cLeft = if ($i -lt 4) { $cBefore } else { [System.Drawing.Color]::FromArgb(160, 160, 170) }
-    $cRight = if ($i -lt 4) { $cAfter } else { [System.Drawing.Color]::FromArgb(120, 200, 255) }
+    $cLeft = if ($left.Label -eq "ORIGINAL") { $cBefore } else { [System.Drawing.Color]::FromArgb(160, 160, 170) }
+    $cRight = if ($right.Label -eq "HD PACK") { $cAfter } else { [System.Drawing.Color]::FromArgb(120, 200, 255) }
     $brushL = New-Object System.Drawing.SolidBrush($cLeft)
     $brushR = New-Object System.Drawing.SolidBrush($cRight)
 
